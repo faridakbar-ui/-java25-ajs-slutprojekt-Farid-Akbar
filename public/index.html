@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <title>Scrum Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Scrum Board</h1>
+
+  <!-- formulär för ny task -->
+  <div class="form">
+    <input id="title" placeholder="Title" />
+    <input id="description" placeholder="Description" />
+   <select id="category">
+  <option value="ux">UX</option>
+  <option value="frontend-dev">Frontend-dev</option>
+  <option value="backend-dev">Backend-dev</option>
+</select>
+    <button onclick="createTask()">Skapa task</button>
+  </div>
+
+  <!-- tre kolumn -->
+  <div class="board">
+
+    <div class="column">
+      <h2>NEW</h2>
+      <div id="newTasks"></div>
+    </div>
+
+    <div class="column">
+      <h2>DOING</h2>
+      <div id="doingTasks"></div>
+    </div>
+
+    <div class="column">
+      <h2>DONE</h2>
+      <div id="doneTasks"></div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
