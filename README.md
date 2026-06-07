@@ -1,22 +1,19 @@
-# scrum board
+## Scrum Board
 
-Ett enkelt scrum board där man kan skapa och hantera tasks i olika statusar.
+Ett enkelt scrum board där man kan skapa och hantera tasks.
 
-# funktioner
+## Funktioner
+Skapa nya tasks
+Flytta tasks mellan New, Doing och Done
+Tilldela en task till en person
+Radera tasks
+SQLite-databas
 
-- Skapa nya tasks
-- Tre kolumner:
-  - New
-  - Doing
-  - Done
-- Tilldela task till person
-- Ändra status på tasks
-- Radera tasks
-- SQLite-databas
+## Installera dependencies:
 
-# dependencies
-npm init -y
-npm install express express-validator
+npm install
 
-# för att starta 
-node src/server.js i terminalen
+## Starta projektet
+Kör:
+
+node server.js
